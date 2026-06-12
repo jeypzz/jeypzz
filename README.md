@@ -18,7 +18,7 @@
 
 ### 🧠 About me
 
-- 🔭 Currently building full-stack apps and **AI developer tooling** (Claude Code plugins, design-to-code workflows).
+- 🔭 Building full-stack web apps, and exploring **AI developer tooling** — Claude Code plugins and design-to-code workflows.
 - ⚡ I like the whole stack: pixel-tight React UIs on the front, Prisma/Express/SQL on the back.
 - 🛠️ I once wrote my own Express MVC framework (**JeypsMVC**) just to understand how the magic works.
 - 📫 Reach me at **jeypsruelo@gmail.com**
@@ -57,11 +57,11 @@
 
 | Project | What it is | Stack | Live |
 | :--- | :--- | :--- | :---: |
-| **[E-Commerce Storefront + CMS](https://github.com/jeypzz/next-prisma-tailwind-ecommerce)** | Full-stack store with an admin panel | Next.js 14 · Prisma · shadcn/ui | [Demo](https://pasargad.vercel.app) |
-| **[claude-designs](https://github.com/jeypzz/claude-designs)** | Claude Code plugin that turns Claude into a senior UI/UX design consultant | Claude Code · Figma | — |
-| **[Issue Tracker](https://github.com/jeypzz/Issue-tracker)** | Full-stack issue tracking app | Next.js · TypeScript | [Demo](https://issue-tracker-jeypzz.vercel.app) |
+| **[Issue Tracker](https://github.com/jeypzz/Issue-tracker)** | Full-stack issue tracker with auth, filters & a dashboard | Next.js · TypeScript | [Demo](https://issue-tracker-jeypzz.vercel.app) |
 | **[Game Hub](https://github.com/jeypzz/game-hub)** | Game discovery app on the RAWG API | React · TypeScript | [Demo](https://game-hub-jeypzz.vercel.app) |
 | **[iPhone 13 Landing Page](https://github.com/jeypzz/Iphone-13-Landing-Page)** | 3D product landing page | React · Three.js | [Demo](https://iphonelanding.vercel.app) |
+| **[JeypsMVC Framework](https://github.com/jeypzz/MVC-Framework)** | A custom Express MVC framework I built from scratch | Node.js · Express · SQL | — |
+| **[Facetube](https://github.com/jeypzz/Facetube)** | YouTube clone using the YouTube API | React | [Demo](https://facetube.vercel.app) |
 
 ---
 
