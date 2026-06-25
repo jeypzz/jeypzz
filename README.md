@@ -21,7 +21,7 @@
 - 🔭 Building full-stack web apps, and exploring **AI developer tooling** — Claude Code plugins and design-to-code workflows.
 - ⚡ I like the whole stack: pixel-tight React UIs on the front, Prisma/Express/SQL on the back.
 - 🛠️ I once wrote my own Express MVC framework (**JeypsMVC**) just to understand how the magic works.
-- 📫 Reach me at **jeypsruelo@gmail.com**
+- 📫 Reach me at **contact@jeyps.dev** or visit **https://www.jeyps.dev/**
 
 ---
 
@@ -58,7 +58,7 @@
 | Project | What it is | Stack | Live |
 | :--- | :--- | :--- | :---: |
 | **[Issue Tracker](https://github.com/jeypzz/Issue-tracker)** | Full-stack issue tracker with auth, filters & a dashboard | Next.js · TypeScript | [Demo](https://issue-tracker-jeypzz.vercel.app) |
-| **[Game Hub](https://github.com/jeypzz/game-hub)** | Game discovery app on the RAWG API | React · TypeScript | [Demo](https://game-hub-jeypzz.vercel.app) |
+| **[Pawket App | PWA]([https://github.com/jeypzz/game-hub](https://github.com/jeypzz/Pawket-PWA))** | A finance web app that works offline with AI scan receipt/chat feature, all data lives on your device | Next.js · TypeScript | [Demo](https://pawket.jeyps.dev) |
 | **[iPhone 13 Landing Page](https://github.com/jeypzz/Iphone-13-Landing-Page)** | 3D product landing page | React · Three.js | [Demo](https://iphonelanding.vercel.app) |
 | **[JeypsMVC Framework](https://github.com/jeypzz/MVC-Framework)** | A custom Express MVC framework I built from scratch | Node.js · Express · SQL | — |
 | **[Facetube](https://github.com/jeypzz/Facetube)** | YouTube clone using the YouTube API | React | [Demo](https://facetube.vercel.app) |
@@ -81,7 +81,7 @@
 ### 🤝 Connect
 
 <p>
-  <a href="mailto:jeypsruelo@gmail.com">
+  <a href="mailto:contact@jeyps.dev">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://github.com/jeypzz">
