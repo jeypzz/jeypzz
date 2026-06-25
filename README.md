@@ -58,7 +58,7 @@
 | Project | What it is | Stack | Live |
 | :--- | :--- | :--- | :---: |
 | **[Issue Tracker](https://github.com/jeypzz/Issue-tracker)** | Full-stack issue tracker with auth, filters & a dashboard | Next.js · TypeScript | [Demo](https://issue-tracker-jeypzz.vercel.app) |
-| **[Pawket App]** | PWA]([https://github.com/jeypzz/game-hub](https://github.com/jeypzz/Pawket-PWA))** | A finance web app that works offline with AI scan receipt/chat feature, all data lives on your device | Next.js · TypeScript | [Demo](https://pawket.jeyps.dev) |
+| **[Pawket Web App]([https://github.com/jeypzz/game-hub](https://github.com/jeypzz/Pawket-PWA))** | A finance web app that works offline with AI scan receipt/chat feature, all data lives on your device | Next.js · TypeScript | [Demo](https://pawket.jeyps.dev) |
 | **[iPhone 13 Landing Page](https://github.com/jeypzz/Iphone-13-Landing-Page)** | 3D product landing page | React · Three.js | [Demo](https://iphonelanding.vercel.app) |
 | **[JeypsMVC Framework](https://github.com/jeypzz/MVC-Framework)** | A custom Express MVC framework I built from scratch | Node.js · Express · SQL | — |
 | **[Facetube](https://github.com/jeypzz/Facetube)** | YouTube clone using the YouTube API | React | [Demo](https://facetube.vercel.app) |
